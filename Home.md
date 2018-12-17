@@ -82,3 +82,16 @@ HIGH) and needed to be set in order to drive the motors (not floated).
 
 Full steps work but quarter steps (with some 0.0005 sec/step) produced really smooth
 motor trajectories.
+
+### Getting Data from the Camera
+We first detect the edges of the test bed using blob detection. Using the co-ordinates of the edges and the resolution of the screen, we estimate the dimensions of the test bed. Once the point of interest is registered on the subject, the dimensions of the test bed are used to calculate the delta if the point of interest has changed its position. This delta is then translated to the actual offset in terms of the dimensions of the test bed. This is then further converted to the number of steps the motors need to turn in order to re-align the points of interest with the laser pointer.
+
+### Videos
+[Video - Trails ](https://www.youtube.com/watch?v=-v-V5cr2dFo&feature=youtu.be)
+
+[System Overview](https://youtu.be/mmyV9hJ2DyE)
+
+[Final Video](https://youtu.be/ssCai6NLxA8)
+
+### The Team
+![](https://github.com/ese-519/Self-calibrating-surgical-bed/blob/master/the%20team.jpg)
